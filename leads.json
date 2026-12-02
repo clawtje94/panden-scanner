@@ -1,5 +1,5 @@
 {
-  "scan_datum": "2026-11-30T20:39:48.840875",
+  "scan_datum": "2026-12-02T04:44:58.648610",
   "totaal_gescand": 597,
   "na_filter": 572,
   "classificatie_audit": {
@@ -7,12 +7,12 @@
       "wonen": 572,
       "transformatie": 0,
       "verhuurd_wonen": 0,
-      "skip": 4
+      "skip": 3
     },
     "top_skip_redenen": {
-      "type leeg en geen woon-hint — defensief skip": 4
+      "type leeg en geen woon-hint — defensief skip": 3
     },
-    "totaal_voor_filter": 576
+    "totaal_voor_filter": 575
   },
   "kansen": [
     {
@@ -41,11 +41,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-11-30T20:12:03.644987",
-        "laatste_gezien": "2026-11-30T20:12:03.644987",
+        "eerste_gezien": "2026-12-02T04:19:34.289528",
+        "laatste_gezien": "2026-12-02T04:19:34.289528",
         "prijs_historie": [
           {
-            "ts": "2026-11-30T20:12:03.644987",
+            "ts": "2026-12-02T04:19:34.289528",
             "prijs": 275000
           }
         ],
@@ -391,11 +391,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-11-30T20:12:03.644987",
-          "laatste_gezien": "2026-11-30T20:12:03.644987",
+          "eerste_gezien": "2026-12-02T04:19:34.289528",
+          "laatste_gezien": "2026-12-02T04:19:34.289528",
           "prijs_historie": [
             {
-              "ts": "2026-11-30T20:12:03.644987",
+              "ts": "2026-12-02T04:19:34.289528",
               "prijs": 275000
             }
           ],
@@ -512,11 +512,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-11-30T20:12:03.451361",
-        "laatste_gezien": "2026-11-30T20:12:03.451361",
+        "eerste_gezien": "2026-12-02T04:19:34.146242",
+        "laatste_gezien": "2026-12-02T04:19:34.146242",
         "prijs_historie": [
           {
-            "ts": "2026-11-30T20:12:03.451361",
+            "ts": "2026-12-02T04:19:34.146242",
             "prijs": 195000
           }
         ],
@@ -855,11 +855,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-11-30T20:12:03.451361",
-          "laatste_gezien": "2026-11-30T20:12:03.451361",
+          "eerste_gezien": "2026-12-02T04:19:34.146242",
+          "laatste_gezien": "2026-12-02T04:19:34.146242",
           "prijs_historie": [
             {
-              "ts": "2026-11-30T20:12:03.451361",
+              "ts": "2026-12-02T04:19:34.146242",
               "prijs": 195000
             }
           ],
@@ -979,11 +979,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-11-30T20:12:03.645832",
-        "laatste_gezien": "2026-11-30T20:12:03.645832",
+        "eerste_gezien": "2026-12-02T04:19:34.290331",
+        "laatste_gezien": "2026-12-02T04:19:34.290331",
         "prijs_historie": [
           {
-            "ts": "2026-11-30T20:12:03.645832",
+            "ts": "2026-12-02T04:19:34.290331",
             "prijs": 325000
           }
         ],
@@ -1329,11 +1329,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-11-30T20:12:03.645832",
-          "laatste_gezien": "2026-11-30T20:12:03.645832",
+          "eerste_gezien": "2026-12-02T04:19:34.290331",
+          "laatste_gezien": "2026-12-02T04:19:34.290331",
           "prijs_historie": [
             {
-              "ts": "2026-11-30T20:12:03.645832",
+              "ts": "2026-12-02T04:19:34.290331",
               "prijs": 325000
             }
           ],
@@ -1450,11 +1450,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-11-30T20:12:03.681104",
-        "laatste_gezien": "2026-11-30T20:12:03.681104",
+        "eerste_gezien": "2026-12-02T04:19:34.313990",
+        "laatste_gezien": "2026-12-02T04:19:34.313990",
         "prijs_historie": [
           {
-            "ts": "2026-11-30T20:12:03.681104",
+            "ts": "2026-12-02T04:19:34.313990",
             "prijs": 325000
           }
         ],
@@ -1808,11 +1808,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-11-30T20:12:03.681104",
-          "laatste_gezien": "2026-11-30T20:12:03.681104",
+          "eerste_gezien": "2026-12-02T04:19:34.313990",
+          "laatste_gezien": "2026-12-02T04:19:34.313990",
           "prijs_historie": [
             {
-              "ts": "2026-11-30T20:12:03.681104",
+              "ts": "2026-12-02T04:19:34.313990",
               "prijs": 325000
             }
           ],
@@ -2105,6 +2105,34 @@
         "classificatie": {
           "category": "wonen",
           "subtype": "Portiekwoning (veiling)",
+          "is_verhuurd": false,
+          "redenen": [],
+          "risk_flags": []
+        }
+      }
+    },
+    {
+      "adres": "Burgemeester Stulemeijerlaan 7",
+      "stad": "Schiedam",
+      "postcode": "",
+      "prijs": 166000,
+      "opp_m2": 0,
+      "prijs_per_m2": 0.0,
+      "type_woning": "Benedenwoning (veiling)",
+      "url": "https://www.openbareverkoop.nl/kavel/4557/burgemeester-stulemeijerlaan-7-schiedam",
+      "source": "veiling_openbareverkoop",
+      "bouwjaar": 0,
+      "foto_url": "https://www.openbareverkoop.nl/webcontent/images/EFCB2A74B8875A1639CD5667DBBE165D3C40932B",
+      "calc": {
+        "inzet": 166000,
+        "afslag": 166000,
+        "veiling_datum": "13:30",
+        "veilingwijze": "Internet-only Live",
+        "organisatie": "Openbare Verkoop",
+        "is_veiling": true,
+        "classificatie": {
+          "category": "wonen",
+          "subtype": "Benedenwoning (veiling)",
           "is_verhuurd": false,
           "redenen": [],
           "risk_flags": []
