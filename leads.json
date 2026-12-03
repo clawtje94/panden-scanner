@@ -1,10 +1,10 @@
 {
-  "scan_datum": "2026-12-02T04:44:58.648610",
-  "totaal_gescand": 597,
-  "na_filter": 572,
+  "scan_datum": "2026-12-03T09:15:19.796495",
+  "totaal_gescand": 598,
+  "na_filter": 573,
   "classificatie_audit": {
     "per_category": {
-      "wonen": 572,
+      "wonen": 573,
       "transformatie": 0,
       "verhuurd_wonen": 0,
       "skip": 3
@@ -12,7 +12,7 @@
     "top_skip_redenen": {
       "type leeg en geen woon-hint — defensief skip": 3
     },
-    "totaal_voor_filter": 575
+    "totaal_voor_filter": 576
   },
   "kansen": [
     {
@@ -41,11 +41,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-02T04:19:34.289528",
-        "laatste_gezien": "2026-12-02T04:19:34.289528",
+        "eerste_gezien": "2026-12-03T08:57:27.569384",
+        "laatste_gezien": "2026-12-03T08:57:27.569384",
         "prijs_historie": [
           {
-            "ts": "2026-12-02T04:19:34.289528",
+            "ts": "2026-12-03T08:57:27.569384",
             "prijs": 275000
           }
         ],
@@ -391,11 +391,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-02T04:19:34.289528",
-          "laatste_gezien": "2026-12-02T04:19:34.289528",
+          "eerste_gezien": "2026-12-03T08:57:27.569384",
+          "laatste_gezien": "2026-12-03T08:57:27.569384",
           "prijs_historie": [
             {
-              "ts": "2026-12-02T04:19:34.289528",
+              "ts": "2026-12-03T08:57:27.569384",
               "prijs": 275000
             }
           ],
@@ -512,11 +512,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-02T04:19:34.146242",
-        "laatste_gezien": "2026-12-02T04:19:34.146242",
+        "eerste_gezien": "2026-12-03T08:57:27.418894",
+        "laatste_gezien": "2026-12-03T08:57:27.418894",
         "prijs_historie": [
           {
-            "ts": "2026-12-02T04:19:34.146242",
+            "ts": "2026-12-03T08:57:27.418894",
             "prijs": 195000
           }
         ],
@@ -855,11 +855,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-02T04:19:34.146242",
-          "laatste_gezien": "2026-12-02T04:19:34.146242",
+          "eerste_gezien": "2026-12-03T08:57:27.418894",
+          "laatste_gezien": "2026-12-03T08:57:27.418894",
           "prijs_historie": [
             {
-              "ts": "2026-12-02T04:19:34.146242",
+              "ts": "2026-12-03T08:57:27.418894",
               "prijs": 195000
             }
           ],
@@ -979,11 +979,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-02T04:19:34.290331",
-        "laatste_gezien": "2026-12-02T04:19:34.290331",
+        "eerste_gezien": "2026-12-03T08:57:27.570365",
+        "laatste_gezien": "2026-12-03T08:57:27.570365",
         "prijs_historie": [
           {
-            "ts": "2026-12-02T04:19:34.290331",
+            "ts": "2026-12-03T08:57:27.570365",
             "prijs": 325000
           }
         ],
@@ -1329,11 +1329,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-02T04:19:34.290331",
-          "laatste_gezien": "2026-12-02T04:19:34.290331",
+          "eerste_gezien": "2026-12-03T08:57:27.570365",
+          "laatste_gezien": "2026-12-03T08:57:27.570365",
           "prijs_historie": [
             {
-              "ts": "2026-12-02T04:19:34.290331",
+              "ts": "2026-12-03T08:57:27.570365",
               "prijs": 325000
             }
           ],
@@ -1450,11 +1450,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-02T04:19:34.313990",
-        "laatste_gezien": "2026-12-02T04:19:34.313990",
+        "eerste_gezien": "2026-12-03T08:57:27.602183",
+        "laatste_gezien": "2026-12-03T08:57:27.602183",
         "prijs_historie": [
           {
-            "ts": "2026-12-02T04:19:34.313990",
+            "ts": "2026-12-03T08:57:27.602183",
             "prijs": 325000
           }
         ],
@@ -1808,11 +1808,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-02T04:19:34.313990",
-          "laatste_gezien": "2026-12-02T04:19:34.313990",
+          "eerste_gezien": "2026-12-03T08:57:27.602183",
+          "laatste_gezien": "2026-12-03T08:57:27.602183",
           "prijs_historie": [
             {
-              "ts": "2026-12-02T04:19:34.313990",
+              "ts": "2026-12-03T08:57:27.602183",
               "prijs": 325000
             }
           ],
@@ -1908,6 +1908,518 @@
           },
           "korting_modifier": 0.0,
           "argumenten": [],
+          "strategie": "Krappe deal — pas bij aggressief bod rendabel."
+        }
+      }
+    },
+    {
+      "adres": "Polderlaan 44 A",
+      "stad": "Rotterdam",
+      "postcode": "3074 ME",
+      "wijk": "",
+      "prijs": 325000,
+      "opp_m2": 117,
+      "prijs_per_m2": 2778,
+      "type_woning": "",
+      "bouwjaar": 0,
+      "energie_label": "",
+      "kamers": 4,
+      "source": "mkl_ooms",
+      "url": "https://ooms.com/wonen/aanbod/polderlaan-44-a-rotterdam-rm124760",
+      "foto_url": "",
+      "foto_urls": [],
+      "strategie": "fix_flip",
+      "marge_pct": 16.0,
+      "winst_euro": 88226,
+      "roi_pct": 19.1,
+      "totale_kosten": 462449,
+      "verwachte_opbrengst": 550676,
+      "score": 5,
+      "is_opknapper": false,
+      "motion": {
+        "dagen_online": 0,
+        "eerste_gezien": "2026-12-03T08:57:27.371093",
+        "laatste_gezien": "2026-12-03T08:57:27.371093",
+        "prijs_historie": [
+          {
+            "ts": "2026-12-03T08:57:27.371093",
+            "prijs": 325000
+          }
+        ],
+        "eerste_prijs": 325000,
+        "huidige_prijs": 325000,
+        "prijsverlaging_euro": 0,
+        "prijsverlaging_pct": 0.0,
+        "aantal_prijsverlagingen": 0,
+        "makelaarswissel": false,
+        "makelaars_recent": [],
+        "onder_bod_terug": false,
+        "motivated_score": 0,
+        "motivated": false
+      },
+      "ep_online": {},
+      "bag": {
+        "bouwjaar": 1925,
+        "oppervlakte": 145,
+        "gebruiksdoel": "woonfunctie",
+        "pandstatus": "Pand in gebruik",
+        "status": "Verblijfsobject in gebruik",
+        "wijk": "Feijenoord",
+        "buurt": "Hillesluis"
+      },
+      "monument": {
+        "is_rijksmonument": false
+      },
+      "erfpacht_detail": {},
+      "risks": {
+        "flags": [
+          {
+            "niveau": "oranje",
+            "label": "Oppervlak afwijking 19%",
+            "details": "Funda: 117 m², BAG: 145 m². Controleer NEN 2580."
+          },
+          {
+            "niveau": "oranje",
+            "label": "Splitsen verboden (wijk)",
+            "details": "GBO per unit 58 m² < vereist 85 m² (NPRZ-kerngebied)"
+          }
+        ],
+        "kansen": [],
+        "zwaarste": "oranje",
+        "aantal": 2
+      },
+      "dealscore": {
+        "score": 0,
+        "grade": "D",
+        "breakdown": [
+          {
+            "onderdeel": "Marge",
+            "punten": 6,
+            "uitleg": "6.6% (worst-case P25) → 6/30"
+          },
+          {
+            "onderdeel": "Verkoop-confidence",
+            "punten": 0,
+            "uitleg": "onvoldoende (0/100) — N=0 refs"
+          },
+          {
+            "onderdeel": "Verkoop onbetrouwbaar",
+            "punten": -10,
+            "uitleg": "Geen/te weinig vergelijkbare panden"
+          },
+          {
+            "onderdeel": "Kwaliteitsscore",
+            "punten": 5,
+            "uitleg": "5/10 (bouwjaar/label/eigen grond/etc)"
+          },
+          {
+            "onderdeel": "Oppervlak-mismatch",
+            "punten": -5,
+            "uitleg": "Oppervlak afwijking 19%"
+          }
+        ]
+      },
+      "scenarios": {
+        "worst": {
+          "verkoop_m2": 4320.0,
+          "omzet": 505440,
+          "makelaar": 7581,
+          "notaris": 2500,
+          "netto": 495358,
+          "winst": 32909,
+          "marge_pct": 6.6,
+          "roi_pct": 7.1
+        },
+        "realistic": {
+          "verkoop_m2": 4800,
+          "omzet": 561600,
+          "makelaar": 8424,
+          "notaris": 2500,
+          "netto": 550676,
+          "winst": 88226,
+          "marge_pct": 16.0,
+          "roi_pct": 19.1
+        },
+        "best": {
+          "verkoop_m2": 5280.0,
+          "omzet": 617760,
+          "makelaar": 9266,
+          "notaris": 2500,
+          "netto": 605993,
+          "winst": 143544,
+          "marge_pct": 23.7,
+          "roi_pct": 31.0
+        }
+      },
+      "verkoop_referentie": {
+        "p25_pm2": 0,
+        "p50_pm2": 0,
+        "p75_pm2": 0,
+        "n_refs": 0,
+        "n_high_label": 0,
+        "spread_pct": 0.0,
+        "avg_days_online": null,
+        "match_niveau": "geen",
+        "confidence": 0,
+        "confidence_label": "onvoldoende",
+        "waarschuwingen": [
+          "Geen vergelijkbare panden gevonden — verkoop-schatting valt terug op config"
+        ],
+        "wijk": ""
+      },
+      "bod_advies": {
+        "vraagprijs": 325000,
+        "aggressief": {
+          "bod": 279500,
+          "korting_pct": 14.0,
+          "label": "Agressief"
+        },
+        "markt": {
+          "bod": 305500,
+          "korting_pct": 6.0,
+          "label": "Markt"
+        },
+        "plafond": {
+          "bod": 309688,
+          "tekst": "309,688",
+          "label": "Plafond (10% worst-marge)"
+        },
+        "korting_modifier": 2.0,
+        "argumenten": [
+          "Oppervlakte-afwijking tussen Funda en BAG — kleiner pand dan geadverteerd."
+        ],
+        "strategie": "Krappe deal — pas bij aggressief bod rendabel."
+      },
+      "calc": {
+        "vraagprijs": 325000,
+        "ovb_pct": 8.0,
+        "ovb": 26000,
+        "notaris_makelaar_aankoop": 4225,
+        "aankoop_totaal": 355225,
+        "renovatie_per_m2": 757,
+        "renovatie_detail": {
+          "componenten": [
+            {
+              "naam": "Keuken renovatie",
+              "kosten": 12600,
+              "reden": "Nieuwe fronten, apparatuur, blad, tegelwerk",
+              "kosten_basis": 14000
+            },
+            {
+              "naam": "Badkamer renovatie",
+              "kosten": 10800,
+              "reden": "Nieuwe tegels, sanitair, kranen",
+              "kosten_basis": 12000
+            },
+            {
+              "naam": "Toilet opknappen",
+              "kosten": 2250,
+              "reden": "Nieuwe WC pot, fontein, kleine tegelreparaties",
+              "kosten_basis": 2500
+            },
+            {
+              "naam": "Vloeren (70/m²)",
+              "kosten": 7371,
+              "reden": "Egaliseren + PVC click vloer leggen",
+              "kosten_basis": 8190
+            },
+            {
+              "naam": "Schilderwerk (35/m²)",
+              "kosten": 3685,
+              "reden": "Latex muren+plafonds + binnenkozijnen schilderen",
+              "kosten_basis": 4095
+            },
+            {
+              "naam": "Elektra upgraden",
+              "kosten": 3150,
+              "reden": "Groepenkast + extra groepen + stopcontacten",
+              "kosten_basis": 3500
+            },
+            {
+              "naam": "Leidingwerk aanpassen",
+              "kosten": 1800,
+              "reden": "Verouderd leidingwerk bijwerken",
+              "kosten_basis": 2000
+            },
+            {
+              "naam": "Isolatie (dak+vloer+spouw)",
+              "kosten": 7897,
+              "reden": "Label ?: dak 3217, vloer 3510, spouw 2047",
+              "kosten_basis": 8775
+            },
+            {
+              "naam": "Ramen HR++ (14x)",
+              "kosten": 18900,
+              "reden": "Enkel/dubbel glas naar HR++ incl nieuwe kozijnen",
+              "kosten_basis": 21000
+            },
+            {
+              "naam": "CV-ketel nieuw (HR-combi)",
+              "kosten": 1980,
+              "reden": "Nieuwe HR-combi ketel incl installatie",
+              "kosten_basis": 2200
+            },
+            {
+              "naam": "Radiatoren (7x)",
+              "kosten": 1134,
+              "reden": "Oude radiatoren vervangen (7 stuks)",
+              "kosten_basis": 1260
+            },
+            {
+              "naam": "Buitenschilderwerk",
+              "kosten": 2250,
+              "reden": "Kozijnen buiten schilderen",
+              "kosten_basis": 2500
+            },
+            {
+              "naam": "Onvoorzien (12%)",
+              "kosten": 8858,
+              "reden": "Buffer voor verrassingen (asbest, fundering, verborgen gebreken)",
+              "kosten_basis": 9842
+            },
+            {
+              "naam": "Architect + leges (8%)",
+              "kosten": 5905,
+              "reden": "Ontwerp, vergunning, bouwbegeleiding",
+              "kosten_basis": 6561
+            }
+          ],
+          "totaal": 88580,
+          "per_m2": 757,
+          "onvoorzien_pct": 12,
+          "wijk_factor": 0.9,
+          "wijk_bron": "PC4 3074"
+        },
+        "bouw_totaal": 88580,
+        "looptijd_maanden": 7,
+        "rente_pct": 8.0,
+        "financiering_basis": 399515,
+        "rente": 18644,
+        "totaal_kosten": 462449,
+        "verkoop_m2": 4800,
+        "verkoop_bron": "config",
+        "referenties": [],
+        "bruto_verkoopprijs": 561600,
+        "makelaar_verkoop": 8424,
+        "notaris_verkoop": 2500,
+        "verkoop_kosten": 10924,
+        "netto_opbrengst": 550676,
+        "winst": 88226,
+        "marge_pct": 16.0,
+        "roi_pct": 19.1,
+        "bod_korting_pct": 10,
+        "bod": 292500,
+        "bod_totaal_investering": 425268,
+        "bod_winst": 125407,
+        "bod_marge_pct": 22.8,
+        "scenarios": {
+          "worst": {
+            "verkoop_m2": 4320.0,
+            "omzet": 505440,
+            "makelaar": 7581,
+            "notaris": 2500,
+            "netto": 495358,
+            "winst": 32909,
+            "marge_pct": 6.6,
+            "roi_pct": 7.1
+          },
+          "realistic": {
+            "verkoop_m2": 4800,
+            "omzet": 561600,
+            "makelaar": 8424,
+            "notaris": 2500,
+            "netto": 550676,
+            "winst": 88226,
+            "marge_pct": 16.0,
+            "roi_pct": 19.1
+          },
+          "best": {
+            "verkoop_m2": 5280.0,
+            "omzet": 617760,
+            "makelaar": 9266,
+            "notaris": 2500,
+            "netto": 605993,
+            "winst": 143544,
+            "marge_pct": 23.7,
+            "roi_pct": 31.0
+          }
+        },
+        "verkoop_referentie": {
+          "p25_pm2": 0,
+          "p50_pm2": 0,
+          "p75_pm2": 0,
+          "n_refs": 0,
+          "n_high_label": 0,
+          "spread_pct": 0.0,
+          "avg_days_online": null,
+          "match_niveau": "geen",
+          "confidence": 0,
+          "confidence_label": "onvoldoende",
+          "waarschuwingen": [
+            "Geen vergelijkbare panden gevonden — verkoop-schatting valt terug op config"
+          ],
+          "wijk": ""
+        },
+        "splitsen": {
+          "mag_splitsen": false,
+          "uitleg": "Splitsen NIET toegestaan in Rotterdam op dit adres. GBO per unit 58 m² < vereist 85 m² (NPRZ-kerngebied)",
+          "vergunning": "woningvormingsvergunning",
+          "min_opp_m2": 100,
+          "max_units": 3,
+          "min_per_unit_m2": 50,
+          "opp_per_unit": 58.5,
+          "bijzonderheden": "Per 1-7-2025: standaard 50 m² per unit. In NPRZ-kerngebieden (delen Feijenoord 3071-3075 en Charlois 3081-3083) geldt 85 m². Woningvormings- + splitsingsvergunning vereist (ca. EUR 1.350).",
+          "wijkcheck": {
+            "mag": false,
+            "min_per_unit_m2": 85,
+            "is_nprz": true,
+            "opp_per_unit": 58.5,
+            "redenen": [
+              "GBO per unit 58 m² < vereist 85 m² (NPRZ-kerngebied)"
+            ],
+            "regime": "rotterdam_2025"
+          }
+        },
+        "opbouwen": {
+          "mag_opbouwen": null,
+          "uitleg": "Woningtype '' niet gevonden voor Rotterdam. Bekende types: tussenwoning, hoekwoning, twee_onder_een_kap, vrijstaand, appartement.",
+          "max_hoogte_m": null,
+          "max_verdiepingen": null,
+          "dakopbouw_toegestaan": null,
+          "ruimte_over_m": null,
+          "bijzonderheden": "Rotterdam is relatief soepel met opbouwen. Dakopbouw vergunningvrij onder voorwaarden. Welstandsnota Rotterdam: gebiedsafhankelijk."
+        },
+        "looptijd_detail": {
+          "totaal_maanden": 7,
+          "vergunning_maanden": 1,
+          "verbouw_maanden": 4.4,
+          "verkoop_maanden": 2,
+          "verkoop_bron": "landelijk gemiddelde",
+          "type": "medium"
+        },
+        "validatie": {
+          "goedgekeurd": true,
+          "onze_pm2": 4800,
+          "bronnen": {},
+          "gem_extern_pm2": 0,
+          "afwijking_pct": 0,
+          "gecorrigeerde_pm2": 4800,
+          "reden": "Geen externe bronnen beschikbaar"
+        },
+        "motion": {
+          "dagen_online": 0,
+          "eerste_gezien": "2026-12-03T08:57:27.371093",
+          "laatste_gezien": "2026-12-03T08:57:27.371093",
+          "prijs_historie": [
+            {
+              "ts": "2026-12-03T08:57:27.371093",
+              "prijs": 325000
+            }
+          ],
+          "eerste_prijs": 325000,
+          "huidige_prijs": 325000,
+          "prijsverlaging_euro": 0,
+          "prijsverlaging_pct": 0.0,
+          "aantal_prijsverlagingen": 0,
+          "makelaarswissel": false,
+          "makelaars_recent": [],
+          "onder_bod_terug": false,
+          "motivated_score": 0,
+          "motivated": false
+        },
+        "bag": {
+          "bouwjaar": 1925,
+          "oppervlakte": 145,
+          "gebruiksdoel": "woonfunctie",
+          "pandstatus": "Pand in gebruik",
+          "status": "Verblijfsobject in gebruik",
+          "wijk": "Feijenoord",
+          "buurt": "Hillesluis"
+        },
+        "cbs": {
+          "wijkcode": "GM0599",
+          "gemeente": "Rotterdam",
+          "bevolkingsdichtheid": 3081,
+          "gem_woz_x1000": 342,
+          "pct_koop": 35,
+          "pct_huur": 65,
+          "pct_corp": 43,
+          "pct_meergezins": 75,
+          "nieuwbouw_woningen": 2269
+        },
+        "wijk_kwaliteit": 45,
+        "monument": {
+          "is_rijksmonument": false
+        },
+        "risks": {
+          "flags": [
+            {
+              "niveau": "oranje",
+              "label": "Oppervlak afwijking 19%",
+              "details": "Funda: 117 m², BAG: 145 m². Controleer NEN 2580."
+            },
+            {
+              "niveau": "oranje",
+              "label": "Splitsen verboden (wijk)",
+              "details": "GBO per unit 58 m² < vereist 85 m² (NPRZ-kerngebied)"
+            }
+          ],
+          "kansen": [],
+          "zwaarste": "oranje",
+          "aantal": 2
+        },
+        "dealscore": {
+          "score": 0,
+          "grade": "D",
+          "breakdown": [
+            {
+              "onderdeel": "Marge",
+              "punten": 6,
+              "uitleg": "6.6% (worst-case P25) → 6/30"
+            },
+            {
+              "onderdeel": "Verkoop-confidence",
+              "punten": 0,
+              "uitleg": "onvoldoende (0/100) — N=0 refs"
+            },
+            {
+              "onderdeel": "Verkoop onbetrouwbaar",
+              "punten": -10,
+              "uitleg": "Geen/te weinig vergelijkbare panden"
+            },
+            {
+              "onderdeel": "Kwaliteitsscore",
+              "punten": 5,
+              "uitleg": "5/10 (bouwjaar/label/eigen grond/etc)"
+            },
+            {
+              "onderdeel": "Oppervlak-mismatch",
+              "punten": -5,
+              "uitleg": "Oppervlak afwijking 19%"
+            }
+          ]
+        },
+        "bod_advies": {
+          "vraagprijs": 325000,
+          "aggressief": {
+            "bod": 279500,
+            "korting_pct": 14.0,
+            "label": "Agressief"
+          },
+          "markt": {
+            "bod": 305500,
+            "korting_pct": 6.0,
+            "label": "Markt"
+          },
+          "plafond": {
+            "bod": 309688,
+            "tekst": "309,688",
+            "label": "Plafond (10% worst-marge)"
+          },
+          "korting_modifier": 2.0,
+          "argumenten": [
+            "Oppervlakte-afwijking tussen Funda en BAG — kleiner pand dan geadverteerd."
+          ],
           "strategie": "Krappe deal — pas bij aggressief bod rendabel."
         }
       }
