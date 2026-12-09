@@ -1,10 +1,10 @@
 {
-  "scan_datum": "2026-12-08T19:56:25.767801",
-  "totaal_gescand": 580,
-  "na_filter": 554,
+  "scan_datum": "2026-12-09T22:44:20.270288",
+  "totaal_gescand": 607,
+  "na_filter": 581,
   "classificatie_audit": {
     "per_category": {
-      "wonen": 554,
+      "wonen": 581,
       "transformatie": 0,
       "verhuurd_wonen": 0,
       "skip": 3
@@ -12,7 +12,7 @@
     "top_skip_redenen": {
       "type leeg en geen woon-hint — defensief skip": 3
     },
-    "totaal_voor_filter": 557
+    "totaal_voor_filter": 584
   },
   "kansen": [
     {
@@ -41,11 +41,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-08T19:31:43.429555",
-        "laatste_gezien": "2026-12-08T19:31:43.429555",
+        "eerste_gezien": "2026-12-09T22:20:41.898354",
+        "laatste_gezien": "2026-12-09T22:20:41.898354",
         "prijs_historie": [
           {
-            "ts": "2026-12-08T19:31:43.429555",
+            "ts": "2026-12-09T22:20:41.898354",
             "prijs": 275000
           }
         ],
@@ -391,11 +391,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-08T19:31:43.429555",
-          "laatste_gezien": "2026-12-08T19:31:43.429555",
+          "eerste_gezien": "2026-12-09T22:20:41.898354",
+          "laatste_gezien": "2026-12-09T22:20:41.898354",
           "prijs_historie": [
             {
-              "ts": "2026-12-08T19:31:43.429555",
+              "ts": "2026-12-09T22:20:41.898354",
               "prijs": 275000
             }
           ],
@@ -512,11 +512,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-08T19:31:43.183422",
-        "laatste_gezien": "2026-12-08T19:31:43.183422",
+        "eerste_gezien": "2026-12-09T22:20:41.771582",
+        "laatste_gezien": "2026-12-09T22:20:41.771582",
         "prijs_historie": [
           {
-            "ts": "2026-12-08T19:31:43.183422",
+            "ts": "2026-12-09T22:20:41.771582",
             "prijs": 195000
           }
         ],
@@ -855,11 +855,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-08T19:31:43.183422",
-          "laatste_gezien": "2026-12-08T19:31:43.183422",
+          "eerste_gezien": "2026-12-09T22:20:41.771582",
+          "laatste_gezien": "2026-12-09T22:20:41.771582",
           "prijs_historie": [
             {
-              "ts": "2026-12-08T19:31:43.183422",
+              "ts": "2026-12-09T22:20:41.771582",
               "prijs": 195000
             }
           ],
@@ -979,11 +979,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-08T19:31:43.430524",
-        "laatste_gezien": "2026-12-08T19:31:43.430524",
+        "eerste_gezien": "2026-12-09T22:20:41.899284",
+        "laatste_gezien": "2026-12-09T22:20:41.899284",
         "prijs_historie": [
           {
-            "ts": "2026-12-08T19:31:43.430524",
+            "ts": "2026-12-09T22:20:41.899284",
             "prijs": 325000
           }
         ],
@@ -1329,11 +1329,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-08T19:31:43.430524",
-          "laatste_gezien": "2026-12-08T19:31:43.430524",
+          "eerste_gezien": "2026-12-09T22:20:41.899284",
+          "laatste_gezien": "2026-12-09T22:20:41.899284",
           "prijs_historie": [
             {
-              "ts": "2026-12-08T19:31:43.430524",
+              "ts": "2026-12-09T22:20:41.899284",
               "prijs": 325000
             }
           ],
@@ -1450,11 +1450,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-08T19:31:43.455057",
-        "laatste_gezien": "2026-12-08T19:31:43.455057",
+        "eerste_gezien": "2026-12-09T22:20:41.921345",
+        "laatste_gezien": "2026-12-09T22:20:41.921345",
         "prijs_historie": [
           {
-            "ts": "2026-12-08T19:31:43.455057",
+            "ts": "2026-12-09T22:20:41.921345",
             "prijs": 325000
           }
         ],
@@ -1808,11 +1808,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-08T19:31:43.455057",
-          "laatste_gezien": "2026-12-08T19:31:43.455057",
+          "eerste_gezien": "2026-12-09T22:20:41.921345",
+          "laatste_gezien": "2026-12-09T22:20:41.921345",
           "prijs_historie": [
             {
-              "ts": "2026-12-08T19:31:43.455057",
+              "ts": "2026-12-09T22:20:41.921345",
               "prijs": 325000
             }
           ],
@@ -1938,11 +1938,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-08T19:31:43.143303",
-        "laatste_gezien": "2026-12-08T19:31:43.143303",
+        "eerste_gezien": "2026-12-09T22:20:41.734527",
+        "laatste_gezien": "2026-12-09T22:20:41.734527",
         "prijs_historie": [
           {
-            "ts": "2026-12-08T19:31:43.143303",
+            "ts": "2026-12-09T22:20:41.734527",
             "prijs": 325000
           }
         ],
@@ -2308,11 +2308,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-08T19:31:43.143303",
-          "laatste_gezien": "2026-12-08T19:31:43.143303",
+          "eerste_gezien": "2026-12-09T22:20:41.734527",
+          "laatste_gezien": "2026-12-09T22:20:41.734527",
           "prijs_historie": [
             {
-              "ts": "2026-12-08T19:31:43.143303",
+              "ts": "2026-12-09T22:20:41.734527",
               "prijs": 325000
             }
           ],
@@ -2617,6 +2617,34 @@
         "classificatie": {
           "category": "wonen",
           "subtype": "Portiekwoning (veiling)",
+          "is_verhuurd": false,
+          "redenen": [],
+          "risk_flags": []
+        }
+      }
+    },
+    {
+      "adres": "Wijnandt van Elststraat 76",
+      "stad": "Rijswijk Zh",
+      "postcode": "",
+      "prijs": 176000,
+      "opp_m2": 0,
+      "prijs_per_m2": 0.0,
+      "type_woning": "Appartement (veiling)",
+      "url": "https://www.openbareverkoop.nl/kavel/4571/wijnandt-van-elststraat-76-rijswijk-zh",
+      "source": "veiling_openbareverkoop",
+      "bouwjaar": 0,
+      "foto_url": "https://www.openbareverkoop.nl/webcontent/images/73070A45BAD844A985236BFE7B0A0CF6BD1D3E47",
+      "calc": {
+        "inzet": 176000,
+        "afslag": 188000,
+        "veiling_datum": "13:30",
+        "veilingwijze": "Internet-only Timed",
+        "organisatie": "Openbare Verkoop",
+        "is_veiling": true,
+        "classificatie": {
+          "category": "wonen",
+          "subtype": "Appartement (veiling)",
           "is_verhuurd": false,
           "redenen": [],
           "risk_flags": []
