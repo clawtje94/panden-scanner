@@ -1,10 +1,10 @@
 {
-  "scan_datum": "2026-12-11T00:16:32.063332",
-  "totaal_gescand": 603,
-  "na_filter": 579,
+  "scan_datum": "2026-12-12T00:53:30.599577",
+  "totaal_gescand": 612,
+  "na_filter": 586,
   "classificatie_audit": {
     "per_category": {
-      "wonen": 579,
+      "wonen": 586,
       "transformatie": 0,
       "verhuurd_wonen": 0,
       "skip": 3
@@ -12,7 +12,7 @@
     "top_skip_redenen": {
       "type leeg en geen woon-hint — defensief skip": 3
     },
-    "totaal_voor_filter": 582
+    "totaal_voor_filter": 589
   },
   "kansen": [
     {
@@ -41,11 +41,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-11T00:01:00.180407",
-        "laatste_gezien": "2026-12-11T00:01:00.180407",
+        "eerste_gezien": "2026-12-12T00:26:10.756567",
+        "laatste_gezien": "2026-12-12T00:26:10.756567",
         "prijs_historie": [
           {
-            "ts": "2026-12-11T00:01:00.180407",
+            "ts": "2026-12-12T00:26:10.756567",
             "prijs": 275000
           }
         ],
@@ -391,11 +391,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-11T00:01:00.180407",
-          "laatste_gezien": "2026-12-11T00:01:00.180407",
+          "eerste_gezien": "2026-12-12T00:26:10.756567",
+          "laatste_gezien": "2026-12-12T00:26:10.756567",
           "prijs_historie": [
             {
-              "ts": "2026-12-11T00:01:00.180407",
+              "ts": "2026-12-12T00:26:10.756567",
               "prijs": 275000
             }
           ],
@@ -512,11 +512,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-11T00:01:00.181503",
-        "laatste_gezien": "2026-12-11T00:01:00.181503",
+        "eerste_gezien": "2026-12-12T00:26:10.757488",
+        "laatste_gezien": "2026-12-12T00:26:10.757488",
         "prijs_historie": [
           {
-            "ts": "2026-12-11T00:01:00.181503",
+            "ts": "2026-12-12T00:26:10.757488",
             "prijs": 325000
           }
         ],
@@ -862,11 +862,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-11T00:01:00.181503",
-          "laatste_gezien": "2026-12-11T00:01:00.181503",
+          "eerste_gezien": "2026-12-12T00:26:10.757488",
+          "laatste_gezien": "2026-12-12T00:26:10.757488",
           "prijs_historie": [
             {
-              "ts": "2026-12-11T00:01:00.181503",
+              "ts": "2026-12-12T00:26:10.757488",
               "prijs": 325000
             }
           ],
@@ -983,11 +983,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-11T00:01:00.212578",
-        "laatste_gezien": "2026-12-11T00:01:00.212578",
+        "eerste_gezien": "2026-12-12T00:26:10.781100",
+        "laatste_gezien": "2026-12-12T00:26:10.781100",
         "prijs_historie": [
           {
-            "ts": "2026-12-11T00:01:00.212578",
+            "ts": "2026-12-12T00:26:10.781100",
             "prijs": 325000
           }
         ],
@@ -1341,11 +1341,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-11T00:01:00.212578",
-          "laatste_gezien": "2026-12-11T00:01:00.212578",
+          "eerste_gezien": "2026-12-12T00:26:10.781100",
+          "laatste_gezien": "2026-12-12T00:26:10.781100",
           "prijs_historie": [
             {
-              "ts": "2026-12-11T00:01:00.212578",
+              "ts": "2026-12-12T00:26:10.781100",
               "prijs": 325000
             }
           ],
@@ -1446,475 +1446,6 @@
       }
     },
     {
-      "adres": "Schiedamseweg 11",
-      "stad": "Vlaardingen",
-      "postcode": "3134 BA",
-      "wijk": "",
-      "prijs": 285000,
-      "opp_m2": 125,
-      "prijs_per_m2": 2280.0,
-      "type_woning": "",
-      "bouwjaar": 1909,
-      "energie_label": "",
-      "kamers": 4,
-      "source": "pararius",
-      "url": "https://www.pararius.nl/huis-te-koop/vlaardingen/f0a758f3/schiedamseweg",
-      "foto_url": "",
-      "foto_urls": [],
-      "strategie": "fix_flip",
-      "marge_pct": 16.0,
-      "winst_euro": 93914,
-      "roi_pct": 19.0,
-      "totale_kosten": 494585,
-      "verwachte_opbrengst": 588500,
-      "score": 6,
-      "is_opknapper": false,
-      "motion": {
-        "dagen_online": 0,
-        "eerste_gezien": "2026-12-11T00:00:59.609005",
-        "laatste_gezien": "2026-12-11T00:00:59.609005",
-        "prijs_historie": [
-          {
-            "ts": "2026-12-11T00:00:59.609005",
-            "prijs": 285000
-          }
-        ],
-        "eerste_prijs": 285000,
-        "huidige_prijs": 285000,
-        "prijsverlaging_euro": 0,
-        "prijsverlaging_pct": 0.0,
-        "aantal_prijsverlagingen": 0,
-        "makelaarswissel": false,
-        "makelaars_recent": [],
-        "onder_bod_terug": false,
-        "motivated_score": 0,
-        "motivated": false
-      },
-      "ep_online": {},
-      "bag": {
-        "bouwjaar": 1909,
-        "oppervlakte": 128,
-        "gebruiksdoel": "winkelfunctie,woonfunctie",
-        "pandstatus": "Pand in gebruik",
-        "status": "Verblijfsobject in gebruik",
-        "wijk": "Oostwijk",
-        "buurt": "Oostbuurt"
-      },
-      "monument": {
-        "is_rijksmonument": false
-      },
-      "erfpacht_detail": {},
-      "risks": {
-        "flags": [
-          {
-            "niveau": "oranje",
-            "label": "BAG: winkelfunctie,woonfunctie",
-            "details": "Officieel geen woonbestemming in BAG — transformatie-vergunning nodig."
-          }
-        ],
-        "kansen": [],
-        "zwaarste": "oranje",
-        "aantal": 1
-      },
-      "dealscore": {
-        "score": 2,
-        "grade": "D",
-        "breakdown": [
-          {
-            "onderdeel": "Marge",
-            "punten": 6,
-            "uitleg": "6.6% (worst-case P25) → 6/30"
-          },
-          {
-            "onderdeel": "Verkoop-confidence",
-            "punten": 0,
-            "uitleg": "onvoldoende (0/100) — N=0 refs"
-          },
-          {
-            "onderdeel": "Verkoop onbetrouwbaar",
-            "punten": -10,
-            "uitleg": "Geen/te weinig vergelijkbare panden"
-          },
-          {
-            "onderdeel": "Kwaliteitsscore",
-            "punten": 6,
-            "uitleg": "6/10 (bouwjaar/label/eigen grond/etc)"
-          }
-        ]
-      },
-      "scenarios": {
-        "worst": {
-          "verkoop_m2": 4320.0,
-          "omzet": 540000,
-          "makelaar": 8100,
-          "notaris": 2500,
-          "netto": 529400,
-          "winst": 34814,
-          "marge_pct": 6.6,
-          "roi_pct": 7.0
-        },
-        "realistic": {
-          "verkoop_m2": 4800,
-          "omzet": 600000,
-          "makelaar": 9000,
-          "notaris": 2500,
-          "netto": 588500,
-          "winst": 93914,
-          "marge_pct": 16.0,
-          "roi_pct": 19.0
-        },
-        "best": {
-          "verkoop_m2": 5280.0,
-          "omzet": 660000,
-          "makelaar": 9900,
-          "notaris": 2500,
-          "netto": 647600,
-          "winst": 153014,
-          "marge_pct": 23.6,
-          "roi_pct": 30.9
-        }
-      },
-      "verkoop_referentie": {
-        "p25_pm2": 0,
-        "p50_pm2": 0,
-        "p75_pm2": 0,
-        "n_refs": 0,
-        "n_high_label": 0,
-        "spread_pct": 0.0,
-        "avg_days_online": null,
-        "match_niveau": "geen",
-        "confidence": 0,
-        "confidence_label": "onvoldoende",
-        "waarschuwingen": [
-          "Geen vergelijkbare panden gevonden — verkoop-schatting valt terug op config"
-        ],
-        "wijk": ""
-      },
-      "bod_advies": {
-        "vraagprijs": 285000,
-        "aggressief": {
-          "bod": 250800,
-          "korting_pct": 12.0,
-          "label": "Agressief"
-        },
-        "markt": {
-          "bod": 270750,
-          "korting_pct": 5.0,
-          "label": "Markt"
-        },
-        "plafond": {
-          "bod": 268636,
-          "tekst": "268,636",
-          "label": "Plafond (10% worst-marge)"
-        },
-        "korting_modifier": 0.0,
-        "argumenten": [],
-        "strategie": "Krappe deal — pas bij aggressief bod rendabel."
-      },
-      "calc": {
-        "vraagprijs": 285000,
-        "ovb_pct": 8.0,
-        "ovb": 22800,
-        "notaris_makelaar_aankoop": 3705,
-        "aankoop_totaal": 311505,
-        "renovatie_per_m2": 1217,
-        "renovatie_detail": {
-          "componenten": [
-            {
-              "naam": "Keuken compleet nieuw (midden)",
-              "kosten": 18000,
-              "reden": "Volledige keuken met apparatuur, tegels, aanrechtblad, leidingwerk"
-            },
-            {
-              "naam": "Badkamer compleet nieuw (midden)",
-              "kosten": 15000,
-              "reden": "Strippen, tegels wand+vloer, sanitair, leidingwerk, vloerverwarming"
-            },
-            {
-              "naam": "Toilet compleet nieuw",
-              "kosten": 4000,
-              "reden": "Tegels wand+vloer, hang-WC, fontein, spiegel, kraan, arbeid"
-            },
-            {
-              "naam": "Vloeren (85/m²)",
-              "kosten": 10625,
-              "reden": "Ondervloer egaliseren + PVC click vloer (midden kwaliteit)"
-            },
-            {
-              "naam": "Schilderwerk (45/m²)",
-              "kosten": 5625,
-              "reden": "Stucwerk herstellen, latex muren+plafonds, houtwerk+kozijnen+deuren"
-            },
-            {
-              "naam": "Elektra volledig vernieuwen",
-              "kosten": 15000,
-              "reden": "Bj 1909: groepenkast + alle bedrading + stopcontacten (15000)"
-            },
-            {
-              "naam": "Leidingwerk vervangen",
-              "kosten": 6250,
-              "reden": "Bj 1909: water + afvoer volledig vervangen"
-            },
-            {
-              "naam": "Isolatie (dak+vloer+spouw)",
-              "kosten": 9375,
-              "reden": "Label ?: dak 3437, vloer 3750, spouw 2187"
-            },
-            {
-              "naam": "Ramen HR++ (15x)",
-              "kosten": 22500,
-              "reden": "Enkel/dubbel glas naar HR++ incl nieuwe kozijnen"
-            },
-            {
-              "naam": "CV-ketel nieuw (HR-combi)",
-              "kosten": 2200,
-              "reden": "Nieuwe HR-combi ketel incl installatie"
-            },
-            {
-              "naam": "Radiatoren (8x)",
-              "kosten": 1440,
-              "reden": "Oude radiatoren vervangen (8 stuks)"
-            },
-            {
-              "naam": "Dak renovatie",
-              "kosten": 8000,
-              "reden": "Bj 1909: dakbedekking + isolatie vernieuwen (62m2)"
-            },
-            {
-              "naam": "Buitenwerk (voegen+schilderwerk)",
-              "kosten": 5625,
-              "reden": "Voegwerk repareren + kozijnen buiten schilderen"
-            },
-            {
-              "naam": "Onvoorzien (15%)",
-              "kosten": 18546,
-              "reden": "Buffer voor verrassingen (asbest, fundering, verborgen gebreken)"
-            },
-            {
-              "naam": "Architect + leges (8%)",
-              "kosten": 9891,
-              "reden": "Ontwerp, vergunning, bouwbegeleiding"
-            }
-          ],
-          "totaal": 152077,
-          "per_m2": 1217,
-          "onvoorzien_pct": 15,
-          "wijk_factor": 1.0,
-          "wijk_bron": "landelijk"
-        },
-        "bouw_totaal": 152077,
-        "looptijd_maanden": 12,
-        "rente_pct": 8.0,
-        "financiering_basis": 387543,
-        "rente": 31003,
-        "totaal_kosten": 494585,
-        "verkoop_m2": 4800,
-        "verkoop_bron": "config",
-        "referenties": [],
-        "bruto_verkoopprijs": 600000,
-        "makelaar_verkoop": 9000,
-        "notaris_verkoop": 2500,
-        "verkoop_kosten": 11500,
-        "netto_opbrengst": 588500,
-        "winst": 93914,
-        "marge_pct": 16.0,
-        "roi_pct": 19.0,
-        "bod_korting_pct": 10,
-        "bod": 256500,
-        "bod_totaal_investering": 460942,
-        "bod_winst": 127557,
-        "bod_marge_pct": 21.7,
-        "scenarios": {
-          "worst": {
-            "verkoop_m2": 4320.0,
-            "omzet": 540000,
-            "makelaar": 8100,
-            "notaris": 2500,
-            "netto": 529400,
-            "winst": 34814,
-            "marge_pct": 6.6,
-            "roi_pct": 7.0
-          },
-          "realistic": {
-            "verkoop_m2": 4800,
-            "omzet": 600000,
-            "makelaar": 9000,
-            "notaris": 2500,
-            "netto": 588500,
-            "winst": 93914,
-            "marge_pct": 16.0,
-            "roi_pct": 19.0
-          },
-          "best": {
-            "verkoop_m2": 5280.0,
-            "omzet": 660000,
-            "makelaar": 9900,
-            "notaris": 2500,
-            "netto": 647600,
-            "winst": 153014,
-            "marge_pct": 23.6,
-            "roi_pct": 30.9
-          }
-        },
-        "verkoop_referentie": {
-          "p25_pm2": 0,
-          "p50_pm2": 0,
-          "p75_pm2": 0,
-          "n_refs": 0,
-          "n_high_label": 0,
-          "spread_pct": 0.0,
-          "avg_days_online": null,
-          "match_niveau": "geen",
-          "confidence": 0,
-          "confidence_label": "onvoldoende",
-          "waarschuwingen": [
-            "Geen vergelijkbare panden gevonden — verkoop-schatting valt terug op config"
-          ],
-          "wijk": ""
-        },
-        "splitsen": {
-          "mag_splitsen": null,
-          "uitleg": "Geen splitsingbeleid bekend voor Vlaardingen. Check de gemeentelijke huisvestingsverordening.",
-          "vergunning": "onbekend",
-          "min_opp_m2": null,
-          "max_units": null,
-          "min_per_unit_m2": null,
-          "opp_per_unit": 62.5,
-          "bijzonderheden": ""
-        },
-        "opbouwen": {
-          "mag_opbouwen": null,
-          "uitleg": "Geen opbouwbeleid bekend voor Vlaardingen. Check het bestemmingsplan op ruimtelijkeplannen.nl.",
-          "max_hoogte_m": null,
-          "max_verdiepingen": null,
-          "dakopbouw_toegestaan": null,
-          "ruimte_over_m": null,
-          "bijzonderheden": ""
-        },
-        "looptijd_detail": {
-          "totaal_maanden": 12,
-          "vergunning_maanden": 3,
-          "verbouw_maanden": 6.7,
-          "verkoop_maanden": 2,
-          "verkoop_bron": "landelijk gemiddelde",
-          "type": "zwaar"
-        },
-        "validatie": {
-          "goedgekeurd": true,
-          "onze_pm2": 4800,
-          "bronnen": {},
-          "gem_extern_pm2": 0,
-          "afwijking_pct": 0,
-          "gecorrigeerde_pm2": 4800,
-          "reden": "Geen externe bronnen beschikbaar"
-        },
-        "motion": {
-          "dagen_online": 0,
-          "eerste_gezien": "2026-12-11T00:00:59.609005",
-          "laatste_gezien": "2026-12-11T00:00:59.609005",
-          "prijs_historie": [
-            {
-              "ts": "2026-12-11T00:00:59.609005",
-              "prijs": 285000
-            }
-          ],
-          "eerste_prijs": 285000,
-          "huidige_prijs": 285000,
-          "prijsverlaging_euro": 0,
-          "prijsverlaging_pct": 0.0,
-          "aantal_prijsverlagingen": 0,
-          "makelaarswissel": false,
-          "makelaars_recent": [],
-          "onder_bod_terug": false,
-          "motivated_score": 0,
-          "motivated": false
-        },
-        "bag": {
-          "bouwjaar": 1909,
-          "oppervlakte": 128,
-          "gebruiksdoel": "winkelfunctie,woonfunctie",
-          "pandstatus": "Pand in gebruik",
-          "status": "Verblijfsobject in gebruik",
-          "wijk": "Oostwijk",
-          "buurt": "Oostbuurt"
-        },
-        "cbs": {
-          "wijkcode": "GM0622",
-          "gemeente": "Vlaardingen",
-          "bevolkingsdichtheid": 3307,
-          "gem_woz_x1000": 303,
-          "pct_koop": 47,
-          "pct_huur": 53,
-          "pct_corp": 41,
-          "pct_meergezins": 62,
-          "nieuwbouw_woningen": 175
-        },
-        "wijk_kwaliteit": 45,
-        "monument": {
-          "is_rijksmonument": false
-        },
-        "risks": {
-          "flags": [
-            {
-              "niveau": "oranje",
-              "label": "BAG: winkelfunctie,woonfunctie",
-              "details": "Officieel geen woonbestemming in BAG — transformatie-vergunning nodig."
-            }
-          ],
-          "kansen": [],
-          "zwaarste": "oranje",
-          "aantal": 1
-        },
-        "dealscore": {
-          "score": 2,
-          "grade": "D",
-          "breakdown": [
-            {
-              "onderdeel": "Marge",
-              "punten": 6,
-              "uitleg": "6.6% (worst-case P25) → 6/30"
-            },
-            {
-              "onderdeel": "Verkoop-confidence",
-              "punten": 0,
-              "uitleg": "onvoldoende (0/100) — N=0 refs"
-            },
-            {
-              "onderdeel": "Verkoop onbetrouwbaar",
-              "punten": -10,
-              "uitleg": "Geen/te weinig vergelijkbare panden"
-            },
-            {
-              "onderdeel": "Kwaliteitsscore",
-              "punten": 6,
-              "uitleg": "6/10 (bouwjaar/label/eigen grond/etc)"
-            }
-          ]
-        },
-        "bod_advies": {
-          "vraagprijs": 285000,
-          "aggressief": {
-            "bod": 250800,
-            "korting_pct": 12.0,
-            "label": "Agressief"
-          },
-          "markt": {
-            "bod": 270750,
-            "korting_pct": 5.0,
-            "label": "Markt"
-          },
-          "plafond": {
-            "bod": 268636,
-            "tekst": "268,636",
-            "label": "Plafond (10% worst-marge)"
-          },
-          "korting_modifier": 0.0,
-          "argumenten": [],
-          "strategie": "Krappe deal — pas bij aggressief bod rendabel."
-        }
-      }
-    },
-    {
       "adres": "Polderlaan 44 A",
       "stad": "Rotterdam",
       "postcode": "3074 ME",
@@ -1940,11 +1471,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-11T00:00:59.967514",
-        "laatste_gezien": "2026-12-11T00:00:59.967514",
+        "eerste_gezien": "2026-12-12T00:26:10.596484",
+        "laatste_gezien": "2026-12-12T00:26:10.596484",
         "prijs_historie": [
           {
-            "ts": "2026-12-11T00:00:59.967514",
+            "ts": "2026-12-12T00:26:10.596484",
             "prijs": 325000
           }
         ],
@@ -2310,11 +1841,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-11T00:00:59.967514",
-          "laatste_gezien": "2026-12-11T00:00:59.967514",
+          "eerste_gezien": "2026-12-12T00:26:10.596484",
+          "laatste_gezien": "2026-12-12T00:26:10.596484",
           "prijs_historie": [
             {
-              "ts": "2026-12-11T00:00:59.967514",
+              "ts": "2026-12-12T00:26:10.596484",
               "prijs": 325000
             }
           ],
