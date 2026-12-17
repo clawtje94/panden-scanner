@@ -1,5 +1,5 @@
 {
-  "scan_datum": "2026-12-16T18:19:26.286351",
+  "scan_datum": "2026-12-17T14:39:21.844136",
   "totaal_gescand": 609,
   "na_filter": 585,
   "classificatie_audit": {
@@ -41,11 +41,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-16T17:57:35.764374",
-        "laatste_gezien": "2026-12-16T17:57:35.764374",
+        "eerste_gezien": "2026-12-17T14:10:49.470513",
+        "laatste_gezien": "2026-12-17T14:10:49.470513",
         "prijs_historie": [
           {
-            "ts": "2026-12-16T17:57:35.764374",
+            "ts": "2026-12-17T14:10:49.470513",
             "prijs": 275000
           }
         ],
@@ -391,11 +391,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-16T17:57:35.764374",
-          "laatste_gezien": "2026-12-16T17:57:35.764374",
+          "eerste_gezien": "2026-12-17T14:10:49.470513",
+          "laatste_gezien": "2026-12-17T14:10:49.470513",
           "prijs_historie": [
             {
-              "ts": "2026-12-16T17:57:35.764374",
+              "ts": "2026-12-17T14:10:49.470513",
               "prijs": 275000
             }
           ],
@@ -512,11 +512,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-16T17:57:35.765314",
-        "laatste_gezien": "2026-12-16T17:57:35.765314",
+        "eerste_gezien": "2026-12-17T14:10:49.471463",
+        "laatste_gezien": "2026-12-17T14:10:49.471463",
         "prijs_historie": [
           {
-            "ts": "2026-12-16T17:57:35.765314",
+            "ts": "2026-12-17T14:10:49.471463",
             "prijs": 325000
           }
         ],
@@ -862,11 +862,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-16T17:57:35.765314",
-          "laatste_gezien": "2026-12-16T17:57:35.765314",
+          "eerste_gezien": "2026-12-17T14:10:49.471463",
+          "laatste_gezien": "2026-12-17T14:10:49.471463",
           "prijs_historie": [
             {
-              "ts": "2026-12-16T17:57:35.765314",
+              "ts": "2026-12-17T14:10:49.471463",
               "prijs": 325000
             }
           ],
@@ -983,11 +983,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-16T17:57:35.781619",
-        "laatste_gezien": "2026-12-16T17:57:35.781619",
+        "eerste_gezien": "2026-12-17T14:10:49.492828",
+        "laatste_gezien": "2026-12-17T14:10:49.492828",
         "prijs_historie": [
           {
-            "ts": "2026-12-16T17:57:35.781619",
+            "ts": "2026-12-17T14:10:49.492828",
             "prijs": 325000
           }
         ],
@@ -1341,11 +1341,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-16T17:57:35.781619",
-          "laatste_gezien": "2026-12-16T17:57:35.781619",
+          "eerste_gezien": "2026-12-17T14:10:49.492828",
+          "laatste_gezien": "2026-12-17T14:10:49.492828",
           "prijs_historie": [
             {
-              "ts": "2026-12-16T17:57:35.781619",
+              "ts": "2026-12-17T14:10:49.492828",
               "prijs": 325000
             }
           ],
@@ -1471,11 +1471,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-16T17:57:35.639642",
-        "laatste_gezien": "2026-12-16T17:57:35.639642",
+        "eerste_gezien": "2026-12-17T14:10:49.271407",
+        "laatste_gezien": "2026-12-17T14:10:49.271407",
         "prijs_historie": [
           {
-            "ts": "2026-12-16T17:57:35.639642",
+            "ts": "2026-12-17T14:10:49.271407",
             "prijs": 325000
           }
         ],
@@ -1841,11 +1841,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-16T17:57:35.639642",
-          "laatste_gezien": "2026-12-16T17:57:35.639642",
+          "eerste_gezien": "2026-12-17T14:10:49.271407",
+          "laatste_gezien": "2026-12-17T14:10:49.271407",
           "prijs_historie": [
             {
-              "ts": "2026-12-16T17:57:35.639642",
+              "ts": "2026-12-17T14:10:49.271407",
               "prijs": 325000
             }
           ],
@@ -1983,11 +1983,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-16T17:57:35.660640",
-        "laatste_gezien": "2026-12-16T17:57:35.660640",
+        "eerste_gezien": "2026-12-17T14:10:49.297695",
+        "laatste_gezien": "2026-12-17T14:10:49.297695",
         "prijs_historie": [
           {
-            "ts": "2026-12-16T17:57:35.660640",
+            "ts": "2026-12-17T14:10:49.297695",
             "prijs": 325000
           }
         ],
@@ -2353,11 +2353,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-16T17:57:35.660640",
-          "laatste_gezien": "2026-12-16T17:57:35.660640",
+          "eerste_gezien": "2026-12-17T14:10:49.297695",
+          "laatste_gezien": "2026-12-17T14:10:49.297695",
           "prijs_historie": [
             {
-              "ts": "2026-12-16T17:57:35.660640",
+              "ts": "2026-12-17T14:10:49.297695",
               "prijs": 325000
             }
           ],
@@ -2662,34 +2662,6 @@
         "classificatie": {
           "category": "wonen",
           "subtype": "Portiekwoning (veiling)",
-          "is_verhuurd": false,
-          "redenen": [],
-          "risk_flags": []
-        }
-      }
-    },
-    {
-      "adres": "Wijnandt van Elststraat 76",
-      "stad": "Rijswijk Zh",
-      "postcode": "",
-      "prijs": 176000,
-      "opp_m2": 0,
-      "prijs_per_m2": 0.0,
-      "type_woning": "Appartement (veiling)",
-      "url": "https://www.openbareverkoop.nl/kavel/4571/wijnandt-van-elststraat-76-rijswijk-zh",
-      "source": "veiling_openbareverkoop",
-      "bouwjaar": 0,
-      "foto_url": "https://www.openbareverkoop.nl/webcontent/images/73070A45BAD844A985236BFE7B0A0CF6BD1D3E47",
-      "calc": {
-        "inzet": 176000,
-        "afslag": 188000,
-        "veiling_datum": "13:30",
-        "veilingwijze": "Internet-only Timed",
-        "organisatie": "Openbare Verkoop",
-        "is_veiling": true,
-        "classificatie": {
-          "category": "wonen",
-          "subtype": "Appartement (veiling)",
           "is_verhuurd": false,
           "redenen": [],
           "risk_flags": []
