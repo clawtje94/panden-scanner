@@ -1,10 +1,10 @@
 {
-  "scan_datum": "2026-12-17T14:39:21.844136",
-  "totaal_gescand": 609,
-  "na_filter": 585,
+  "scan_datum": "2026-12-18T14:16:29.772729",
+  "totaal_gescand": 600,
+  "na_filter": 576,
   "classificatie_audit": {
     "per_category": {
-      "wonen": 585,
+      "wonen": 576,
       "transformatie": 0,
       "verhuurd_wonen": 0,
       "skip": 3
@@ -12,7 +12,7 @@
     "top_skip_redenen": {
       "type leeg en geen woon-hint — defensief skip": 3
     },
-    "totaal_voor_filter": 588
+    "totaal_voor_filter": 579
   },
   "kansen": [
     {
@@ -41,11 +41,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-17T14:10:49.470513",
-        "laatste_gezien": "2026-12-17T14:10:49.470513",
+        "eerste_gezien": "2026-12-18T13:49:45.545735",
+        "laatste_gezien": "2026-12-18T13:49:45.545735",
         "prijs_historie": [
           {
-            "ts": "2026-12-17T14:10:49.470513",
+            "ts": "2026-12-18T13:49:45.545735",
             "prijs": 275000
           }
         ],
@@ -391,11 +391,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-17T14:10:49.470513",
-          "laatste_gezien": "2026-12-17T14:10:49.470513",
+          "eerste_gezien": "2026-12-18T13:49:45.545735",
+          "laatste_gezien": "2026-12-18T13:49:45.545735",
           "prijs_historie": [
             {
-              "ts": "2026-12-17T14:10:49.470513",
+              "ts": "2026-12-18T13:49:45.545735",
               "prijs": 275000
             }
           ],
@@ -512,11 +512,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-17T14:10:49.471463",
-        "laatste_gezien": "2026-12-17T14:10:49.471463",
+        "eerste_gezien": "2026-12-18T13:49:45.546820",
+        "laatste_gezien": "2026-12-18T13:49:45.546820",
         "prijs_historie": [
           {
-            "ts": "2026-12-17T14:10:49.471463",
+            "ts": "2026-12-18T13:49:45.546820",
             "prijs": 325000
           }
         ],
@@ -862,11 +862,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-17T14:10:49.471463",
-          "laatste_gezien": "2026-12-17T14:10:49.471463",
+          "eerste_gezien": "2026-12-18T13:49:45.546820",
+          "laatste_gezien": "2026-12-18T13:49:45.546820",
           "prijs_historie": [
             {
-              "ts": "2026-12-17T14:10:49.471463",
+              "ts": "2026-12-18T13:49:45.546820",
               "prijs": 325000
             }
           ],
@@ -983,11 +983,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-17T14:10:49.492828",
-        "laatste_gezien": "2026-12-17T14:10:49.492828",
+        "eerste_gezien": "2026-12-18T13:49:45.569276",
+        "laatste_gezien": "2026-12-18T13:49:45.569276",
         "prijs_historie": [
           {
-            "ts": "2026-12-17T14:10:49.492828",
+            "ts": "2026-12-18T13:49:45.569276",
             "prijs": 325000
           }
         ],
@@ -1003,15 +1003,7 @@
         "motivated": false
       },
       "ep_online": {},
-      "bag": {
-        "bouwjaar": 1902,
-        "oppervlakte": 121,
-        "gebruiksdoel": "woonfunctie",
-        "pandstatus": "Pand in gebruik",
-        "status": "Verblijfsobject in gebruik",
-        "wijk": "Feijenoord",
-        "buurt": "Bloemhof"
-      },
+      "bag": {},
       "monument": {
         "is_rijksmonument": false
       },
@@ -1341,11 +1333,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-17T14:10:49.492828",
-          "laatste_gezien": "2026-12-17T14:10:49.492828",
+          "eerste_gezien": "2026-12-18T13:49:45.569276",
+          "laatste_gezien": "2026-12-18T13:49:45.569276",
           "prijs_historie": [
             {
-              "ts": "2026-12-17T14:10:49.492828",
+              "ts": "2026-12-18T13:49:45.569276",
               "prijs": 325000
             }
           ],
@@ -1359,15 +1351,6 @@
           "onder_bod_terug": false,
           "motivated_score": 0,
           "motivated": false
-        },
-        "bag": {
-          "bouwjaar": 1902,
-          "oppervlakte": 121,
-          "gebruiksdoel": "woonfunctie",
-          "pandstatus": "Pand in gebruik",
-          "status": "Verblijfsobject in gebruik",
-          "wijk": "Feijenoord",
-          "buurt": "Bloemhof"
         },
         "cbs": {
           "wijkcode": "GM0599",
@@ -1471,11 +1454,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-17T14:10:49.271407",
-        "laatste_gezien": "2026-12-17T14:10:49.271407",
+        "eerste_gezien": "2026-12-18T13:49:45.374945",
+        "laatste_gezien": "2026-12-18T13:49:45.374945",
         "prijs_historie": [
           {
-            "ts": "2026-12-17T14:10:49.271407",
+            "ts": "2026-12-18T13:49:45.374945",
             "prijs": 325000
           }
         ],
@@ -1841,11 +1824,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-17T14:10:49.271407",
-          "laatste_gezien": "2026-12-17T14:10:49.271407",
+          "eerste_gezien": "2026-12-18T13:49:45.374945",
+          "laatste_gezien": "2026-12-18T13:49:45.374945",
           "prijs_historie": [
             {
-              "ts": "2026-12-17T14:10:49.271407",
+              "ts": "2026-12-18T13:49:45.374945",
               "prijs": 325000
             }
           ],
@@ -1983,11 +1966,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-17T14:10:49.297695",
-        "laatste_gezien": "2026-12-17T14:10:49.297695",
+        "eerste_gezien": "2026-12-18T13:49:45.408047",
+        "laatste_gezien": "2026-12-18T13:49:45.408047",
         "prijs_historie": [
           {
-            "ts": "2026-12-17T14:10:49.297695",
+            "ts": "2026-12-18T13:49:45.408047",
             "prijs": 325000
           }
         ],
@@ -2353,11 +2336,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-17T14:10:49.297695",
-          "laatste_gezien": "2026-12-17T14:10:49.297695",
+          "eerste_gezien": "2026-12-18T13:49:45.408047",
+          "laatste_gezien": "2026-12-18T13:49:45.408047",
           "prijs_historie": [
             {
-              "ts": "2026-12-17T14:10:49.297695",
+              "ts": "2026-12-18T13:49:45.408047",
               "prijs": 325000
             }
           ],
