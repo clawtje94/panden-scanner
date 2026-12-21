@@ -1,18 +1,16 @@
 {
-  "scan_datum": "2026-12-20T13:34:04.017653",
-  "totaal_gescand": 613,
-  "na_filter": 590,
+  "scan_datum": "2026-12-21T17:08:44.968498",
+  "totaal_gescand": 356,
+  "na_filter": 336,
   "classificatie_audit": {
     "per_category": {
-      "wonen": 590,
+      "wonen": 336,
       "transformatie": 0,
       "verhuurd_wonen": 0,
-      "skip": 3
+      "skip": 0
     },
-    "top_skip_redenen": {
-      "type leeg en geen woon-hint — defensief skip": 3
-    },
-    "totaal_voor_filter": 593
+    "top_skip_redenen": {},
+    "totaal_voor_filter": 336
   },
   "kansen": [
     {
@@ -41,11 +39,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-20T13:14:16.647018",
-        "laatste_gezien": "2026-12-20T13:14:16.647018",
+        "eerste_gezien": "2026-12-21T16:51:28.517433",
+        "laatste_gezien": "2026-12-21T16:51:28.517433",
         "prijs_historie": [
           {
-            "ts": "2026-12-20T13:14:16.647018",
+            "ts": "2026-12-21T16:51:28.517433",
             "prijs": 275000
           }
         ],
@@ -391,11 +389,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-20T13:14:16.647018",
-          "laatste_gezien": "2026-12-20T13:14:16.647018",
+          "eerste_gezien": "2026-12-21T16:51:28.517433",
+          "laatste_gezien": "2026-12-21T16:51:28.517433",
           "prijs_historie": [
             {
-              "ts": "2026-12-20T13:14:16.647018",
+              "ts": "2026-12-21T16:51:28.517433",
               "prijs": 275000
             }
           ],
@@ -512,11 +510,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-20T13:14:16.647989",
-        "laatste_gezien": "2026-12-20T13:14:16.647989",
+        "eerste_gezien": "2026-12-21T16:51:28.518268",
+        "laatste_gezien": "2026-12-21T16:51:28.518268",
         "prijs_historie": [
           {
-            "ts": "2026-12-20T13:14:16.647989",
+            "ts": "2026-12-21T16:51:28.518268",
             "prijs": 325000
           }
         ],
@@ -862,11 +860,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-20T13:14:16.647989",
-          "laatste_gezien": "2026-12-20T13:14:16.647989",
+          "eerste_gezien": "2026-12-21T16:51:28.518268",
+          "laatste_gezien": "2026-12-21T16:51:28.518268",
           "prijs_historie": [
             {
-              "ts": "2026-12-20T13:14:16.647989",
+              "ts": "2026-12-21T16:51:28.518268",
               "prijs": 325000
             }
           ],
@@ -983,11 +981,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-20T13:14:16.671146",
-        "laatste_gezien": "2026-12-20T13:14:16.671146",
+        "eerste_gezien": "2026-12-21T16:51:28.537728",
+        "laatste_gezien": "2026-12-21T16:51:28.537728",
         "prijs_historie": [
           {
-            "ts": "2026-12-20T13:14:16.671146",
+            "ts": "2026-12-21T16:51:28.537728",
             "prijs": 325000
           }
         ],
@@ -1341,11 +1339,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-20T13:14:16.671146",
-          "laatste_gezien": "2026-12-20T13:14:16.671146",
+          "eerste_gezien": "2026-12-21T16:51:28.537728",
+          "laatste_gezien": "2026-12-21T16:51:28.537728",
           "prijs_historie": [
             {
-              "ts": "2026-12-20T13:14:16.671146",
+              "ts": "2026-12-21T16:51:28.537728",
               "prijs": 325000
             }
           ],
@@ -1471,11 +1469,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-20T13:14:16.470347",
-        "laatste_gezien": "2026-12-20T13:14:16.470347",
+        "eerste_gezien": "2026-12-21T16:51:28.293007",
+        "laatste_gezien": "2026-12-21T16:51:28.293007",
         "prijs_historie": [
           {
-            "ts": "2026-12-20T13:14:16.470347",
+            "ts": "2026-12-21T16:51:28.293007",
             "prijs": 325000
           }
         ],
@@ -1841,11 +1839,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-20T13:14:16.470347",
-          "laatste_gezien": "2026-12-20T13:14:16.470347",
+          "eerste_gezien": "2026-12-21T16:51:28.293007",
+          "laatste_gezien": "2026-12-21T16:51:28.293007",
           "prijs_historie": [
             {
-              "ts": "2026-12-20T13:14:16.470347",
+              "ts": "2026-12-21T16:51:28.293007",
               "prijs": 325000
             }
           ],
@@ -1983,11 +1981,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-20T13:14:16.502115",
-        "laatste_gezien": "2026-12-20T13:14:16.502115",
+        "eerste_gezien": "2026-12-21T16:51:28.317475",
+        "laatste_gezien": "2026-12-21T16:51:28.317475",
         "prijs_historie": [
           {
-            "ts": "2026-12-20T13:14:16.502115",
+            "ts": "2026-12-21T16:51:28.317475",
             "prijs": 325000
           }
         ],
@@ -2353,11 +2351,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-20T13:14:16.502115",
-          "laatste_gezien": "2026-12-20T13:14:16.502115",
+          "eerste_gezien": "2026-12-21T16:51:28.317475",
+          "laatste_gezien": "2026-12-21T16:51:28.317475",
           "prijs_historie": [
             {
-              "ts": "2026-12-20T13:14:16.502115",
+              "ts": "2026-12-21T16:51:28.317475",
               "prijs": 325000
             }
           ],
