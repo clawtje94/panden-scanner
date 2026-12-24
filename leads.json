@@ -1,16 +1,16 @@
 {
-  "scan_datum": "2026-12-23T15:03:18.898290",
+  "scan_datum": "2026-12-24T15:04:22.801145",
   "totaal_gescand": 351,
-  "na_filter": 329,
+  "na_filter": 331,
   "classificatie_audit": {
     "per_category": {
-      "wonen": 329,
+      "wonen": 331,
       "transformatie": 0,
       "verhuurd_wonen": 0,
       "skip": 0
     },
     "top_skip_redenen": {},
-    "totaal_voor_filter": 329
+    "totaal_voor_filter": 331
   },
   "kansen": [
     {
@@ -39,11 +39,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-23T14:50:00.870610",
-        "laatste_gezien": "2026-12-23T14:50:00.870610",
+        "eerste_gezien": "2026-12-24T14:50:19.846415",
+        "laatste_gezien": "2026-12-24T14:50:19.846415",
         "prijs_historie": [
           {
-            "ts": "2026-12-23T14:50:00.870610",
+            "ts": "2026-12-24T14:50:19.846415",
             "prijs": 275000
           }
         ],
@@ -389,11 +389,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-23T14:50:00.870610",
-          "laatste_gezien": "2026-12-23T14:50:00.870610",
+          "eerste_gezien": "2026-12-24T14:50:19.846415",
+          "laatste_gezien": "2026-12-24T14:50:19.846415",
           "prijs_historie": [
             {
-              "ts": "2026-12-23T14:50:00.870610",
+              "ts": "2026-12-24T14:50:19.846415",
               "prijs": 275000
             }
           ],
@@ -510,11 +510,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-23T14:50:00.871927",
-        "laatste_gezien": "2026-12-23T14:50:00.871927",
+        "eerste_gezien": "2026-12-24T14:50:19.847269",
+        "laatste_gezien": "2026-12-24T14:50:19.847269",
         "prijs_historie": [
           {
-            "ts": "2026-12-23T14:50:00.871927",
+            "ts": "2026-12-24T14:50:19.847269",
             "prijs": 325000
           }
         ],
@@ -860,11 +860,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-23T14:50:00.871927",
-          "laatste_gezien": "2026-12-23T14:50:00.871927",
+          "eerste_gezien": "2026-12-24T14:50:19.847269",
+          "laatste_gezien": "2026-12-24T14:50:19.847269",
           "prijs_historie": [
             {
-              "ts": "2026-12-23T14:50:00.871927",
+              "ts": "2026-12-24T14:50:19.847269",
               "prijs": 325000
             }
           ],
@@ -981,11 +981,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-23T14:50:00.905683",
-        "laatste_gezien": "2026-12-23T14:50:00.905683",
+        "eerste_gezien": "2026-12-24T14:50:19.867343",
+        "laatste_gezien": "2026-12-24T14:50:19.867343",
         "prijs_historie": [
           {
-            "ts": "2026-12-23T14:50:00.905683",
+            "ts": "2026-12-24T14:50:19.867343",
             "prijs": 325000
           }
         ],
@@ -1339,11 +1339,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-23T14:50:00.905683",
-          "laatste_gezien": "2026-12-23T14:50:00.905683",
+          "eerste_gezien": "2026-12-24T14:50:19.867343",
+          "laatste_gezien": "2026-12-24T14:50:19.867343",
           "prijs_historie": [
             {
-              "ts": "2026-12-23T14:50:00.905683",
+              "ts": "2026-12-24T14:50:19.867343",
               "prijs": 325000
             }
           ],
@@ -1444,466 +1444,6 @@
       }
     },
     {
-      "adres": "Rijksstraatweg 186 322",
-      "stad": "Dordrecht",
-      "postcode": "3316 EJ",
-      "wijk": "",
-      "prijs": 149500,
-      "opp_m2": 65,
-      "prijs_per_m2": 2300.0,
-      "type_woning": "",
-      "bouwjaar": 2022,
-      "energie_label": "",
-      "kamers": 4,
-      "source": "pararius",
-      "url": "https://www.pararius.nl/huis-te-koop/dordrecht/78bb25a2/rijksstraatweg",
-      "foto_url": "",
-      "foto_urls": [],
-      "strategie": "fix_flip",
-      "marge_pct": 17.4,
-      "winst_euro": 53146,
-      "roi_pct": 21.1,
-      "totale_kosten": 251673,
-      "verwachte_opbrengst": 304820,
-      "score": 5,
-      "is_opknapper": false,
-      "motion": {
-        "dagen_online": 0,
-        "eerste_gezien": "2026-12-23T14:50:00.639292",
-        "laatste_gezien": "2026-12-23T14:50:00.639292",
-        "prijs_historie": [
-          {
-            "ts": "2026-12-23T14:50:00.639292",
-            "prijs": 149500
-          }
-        ],
-        "eerste_prijs": 149500,
-        "huidige_prijs": 149500,
-        "prijsverlaging_euro": 0,
-        "prijsverlaging_pct": 0.0,
-        "aantal_prijsverlagingen": 0,
-        "makelaarswissel": false,
-        "makelaars_recent": [],
-        "onder_bod_terug": false,
-        "motivated_score": 0,
-        "motivated": false
-      },
-      "ep_online": {},
-      "bag": {
-        "bouwjaar": 2010,
-        "oppervlakte": 74,
-        "gebruiksdoel": "logiesfunctie",
-        "pandstatus": "Pand in gebruik",
-        "status": "Verblijfsobject in gebruik",
-        "wijk": "Wijk 98 Verspreide bebouwing",
-        "buurt": "Dordtse Biesbosch"
-      },
-      "monument": {
-        "is_rijksmonument": false
-      },
-      "erfpacht_detail": {},
-      "risks": {
-        "flags": [
-          {
-            "niveau": "oranje",
-            "label": "BAG: logiesfunctie",
-            "details": "Officieel geen woonbestemming in BAG — transformatie-vergunning nodig."
-          }
-        ],
-        "kansen": [],
-        "zwaarste": "oranje",
-        "aantal": 1
-      },
-      "dealscore": {
-        "score": 3,
-        "grade": "D",
-        "breakdown": [
-          {
-            "onderdeel": "Marge",
-            "punten": 8,
-            "uitleg": "8.2% (worst-case P25) → 8/30"
-          },
-          {
-            "onderdeel": "Verkoop-confidence",
-            "punten": 0,
-            "uitleg": "onvoldoende (0/100) — N=0 refs"
-          },
-          {
-            "onderdeel": "Verkoop onbetrouwbaar",
-            "punten": -10,
-            "uitleg": "Geen/te weinig vergelijkbare panden"
-          },
-          {
-            "onderdeel": "Kwaliteitsscore",
-            "punten": 5,
-            "uitleg": "5/10 (bouwjaar/label/eigen grond/etc)"
-          }
-        ]
-      },
-      "scenarios": {
-        "worst": {
-          "verkoop_m2": 4320.0,
-          "omzet": 280800,
-          "makelaar": 4212,
-          "notaris": 2500,
-          "netto": 274088,
-          "winst": 22414,
-          "marge_pct": 8.2,
-          "roi_pct": 8.9
-        },
-        "realistic": {
-          "verkoop_m2": 4800,
-          "omzet": 312000,
-          "makelaar": 4680,
-          "notaris": 2500,
-          "netto": 304820,
-          "winst": 53146,
-          "marge_pct": 17.4,
-          "roi_pct": 21.1
-        },
-        "best": {
-          "verkoop_m2": 5280.0,
-          "omzet": 343200,
-          "makelaar": 5148,
-          "notaris": 2500,
-          "netto": 335552,
-          "winst": 83878,
-          "marge_pct": 25.0,
-          "roi_pct": 33.3
-        }
-      },
-      "verkoop_referentie": {
-        "p25_pm2": 0,
-        "p50_pm2": 0,
-        "p75_pm2": 0,
-        "n_refs": 0,
-        "n_high_label": 0,
-        "spread_pct": 0.0,
-        "avg_days_online": null,
-        "match_niveau": "geen",
-        "confidence": 0,
-        "confidence_label": "onvoldoende",
-        "waarschuwingen": [
-          "Geen vergelijkbare panden gevonden — verkoop-schatting valt terug op config"
-        ],
-        "wijk": ""
-      },
-      "bod_advies": {
-        "vraagprijs": 149500,
-        "aggressief": {
-          "bod": 131560,
-          "korting_pct": 12.0,
-          "label": "Agressief"
-        },
-        "markt": {
-          "bod": 142025,
-          "korting_pct": 5.0,
-          "label": "Markt"
-        },
-        "plafond": {
-          "bod": 145014,
-          "tekst": "145,014",
-          "label": "Plafond (10% worst-marge)"
-        },
-        "korting_modifier": 0.0,
-        "argumenten": [],
-        "strategie": "Krappe deal — pas bij aggressief bod rendabel."
-      },
-      "calc": {
-        "vraagprijs": 149500,
-        "ovb_pct": 8.0,
-        "ovb": 11960,
-        "notaris_makelaar_aankoop": 1943,
-        "aankoop_totaal": 163403,
-        "renovatie_per_m2": 1152,
-        "renovatie_detail": {
-          "componenten": [
-            {
-              "naam": "Keuken renovatie",
-              "kosten": 14000,
-              "reden": "Nieuwe fronten, apparatuur, blad, tegelwerk"
-            },
-            {
-              "naam": "Badkamer renovatie",
-              "kosten": 12000,
-              "reden": "Nieuwe tegels, sanitair, kranen"
-            },
-            {
-              "naam": "Toilet opknappen",
-              "kosten": 2500,
-              "reden": "Nieuwe WC pot, fontein, kleine tegelreparaties"
-            },
-            {
-              "naam": "Vloeren (70/m²)",
-              "kosten": 4550,
-              "reden": "Egaliseren + PVC click vloer leggen"
-            },
-            {
-              "naam": "Schilderwerk (35/m²)",
-              "kosten": 2275,
-              "reden": "Latex muren+plafonds + binnenkozijnen schilderen"
-            },
-            {
-              "naam": "Elektra upgraden",
-              "kosten": 3500,
-              "reden": "Groepenkast + extra groepen + stopcontacten"
-            },
-            {
-              "naam": "Leidingwerk aanpassen",
-              "kosten": 2000,
-              "reden": "Verouderd leidingwerk bijwerken"
-            },
-            {
-              "naam": "Isolatie (dak+vloer+spouw)",
-              "kosten": 4875,
-              "reden": "Label ?: dak 1787, vloer 1950, spouw 1137"
-            },
-            {
-              "naam": "Ramen HR++ (8x)",
-              "kosten": 12000,
-              "reden": "Enkel/dubbel glas naar HR++ incl nieuwe kozijnen"
-            },
-            {
-              "naam": "CV-ketel nieuw (HR-combi)",
-              "kosten": 2200,
-              "reden": "Nieuwe HR-combi ketel incl installatie"
-            },
-            {
-              "naam": "Buitenschilderwerk",
-              "kosten": 2500,
-              "reden": "Kozijnen buiten schilderen"
-            },
-            {
-              "naam": "Onvoorzien (12%)",
-              "kosten": 7488,
-              "reden": "Buffer voor verrassingen (asbest, fundering, verborgen gebreken)"
-            },
-            {
-              "naam": "Architect + leges (8%)",
-              "kosten": 4992,
-              "reden": "Ontwerp, vergunning, bouwbegeleiding"
-            }
-          ],
-          "totaal": 74880,
-          "per_m2": 1152,
-          "onvoorzien_pct": 12,
-          "wijk_factor": 1.0,
-          "wijk_bron": "stad Dordrecht"
-        },
-        "bouw_totaal": 74880,
-        "looptijd_maanden": 10,
-        "rente_pct": 8.0,
-        "financiering_basis": 200843,
-        "rente": 13389,
-        "totaal_kosten": 251673,
-        "verkoop_m2": 4800,
-        "verkoop_bron": "config",
-        "referenties": [],
-        "bruto_verkoopprijs": 312000,
-        "makelaar_verkoop": 4680,
-        "notaris_verkoop": 2500,
-        "verkoop_kosten": 7180,
-        "netto_opbrengst": 304820,
-        "winst": 53146,
-        "marge_pct": 17.4,
-        "roi_pct": 21.1,
-        "bod_korting_pct": 10,
-        "bod": 134550,
-        "bod_totaal_investering": 234243,
-        "bod_winst": 70576,
-        "bod_marge_pct": 23.2,
-        "scenarios": {
-          "worst": {
-            "verkoop_m2": 4320.0,
-            "omzet": 280800,
-            "makelaar": 4212,
-            "notaris": 2500,
-            "netto": 274088,
-            "winst": 22414,
-            "marge_pct": 8.2,
-            "roi_pct": 8.9
-          },
-          "realistic": {
-            "verkoop_m2": 4800,
-            "omzet": 312000,
-            "makelaar": 4680,
-            "notaris": 2500,
-            "netto": 304820,
-            "winst": 53146,
-            "marge_pct": 17.4,
-            "roi_pct": 21.1
-          },
-          "best": {
-            "verkoop_m2": 5280.0,
-            "omzet": 343200,
-            "makelaar": 5148,
-            "notaris": 2500,
-            "netto": 335552,
-            "winst": 83878,
-            "marge_pct": 25.0,
-            "roi_pct": 33.3
-          }
-        },
-        "verkoop_referentie": {
-          "p25_pm2": 0,
-          "p50_pm2": 0,
-          "p75_pm2": 0,
-          "n_refs": 0,
-          "n_high_label": 0,
-          "spread_pct": 0.0,
-          "avg_days_online": null,
-          "match_niveau": "geen",
-          "confidence": 0,
-          "confidence_label": "onvoldoende",
-          "waarschuwingen": [
-            "Geen vergelijkbare panden gevonden — verkoop-schatting valt terug op config"
-          ],
-          "wijk": ""
-        },
-        "splitsen": {
-          "mag_splitsen": false,
-          "uitleg": "Splitsen is waarschijnlijk NIET toegestaan in Dordrecht. Totaal oppervlak (65m2) is kleiner dan minimaal vereist (100m2). Vereist: splitsingsvergunning.",
-          "vergunning": "splitsingsvergunning",
-          "min_opp_m2": 100,
-          "max_units": 3,
-          "min_per_unit_m2": 24,
-          "opp_per_unit": 32.5,
-          "bijzonderheden": "Splitsingsvergunning vereist. Min 100m2 totaal, max 3 units. In eiland van Dordrecht: beschermd stadsgezicht.",
-          "wijkcheck": null
-        },
-        "opbouwen": {
-          "mag_opbouwen": null,
-          "uitleg": "Geen opbouwbeleid bekend voor Dordrecht. Check het bestemmingsplan op ruimtelijkeplannen.nl.",
-          "max_hoogte_m": null,
-          "max_verdiepingen": null,
-          "dakopbouw_toegestaan": null,
-          "ruimte_over_m": null,
-          "bijzonderheden": ""
-        },
-        "looptijd_detail": {
-          "totaal_maanden": 10,
-          "vergunning_maanden": 2.5,
-          "verbouw_maanden": 6.0,
-          "verkoop_maanden": 2,
-          "verkoop_bron": "landelijk gemiddelde",
-          "type": "zwaar"
-        },
-        "validatie": {
-          "goedgekeurd": true,
-          "onze_pm2": 4800,
-          "bronnen": {},
-          "gem_extern_pm2": 0,
-          "afwijking_pct": 0,
-          "gecorrigeerde_pm2": 4800,
-          "reden": "Geen externe bronnen beschikbaar"
-        },
-        "motion": {
-          "dagen_online": 0,
-          "eerste_gezien": "2026-12-23T14:50:00.639292",
-          "laatste_gezien": "2026-12-23T14:50:00.639292",
-          "prijs_historie": [
-            {
-              "ts": "2026-12-23T14:50:00.639292",
-              "prijs": 149500
-            }
-          ],
-          "eerste_prijs": 149500,
-          "huidige_prijs": 149500,
-          "prijsverlaging_euro": 0,
-          "prijsverlaging_pct": 0.0,
-          "aantal_prijsverlagingen": 0,
-          "makelaarswissel": false,
-          "makelaars_recent": [],
-          "onder_bod_terug": false,
-          "motivated_score": 0,
-          "motivated": false
-        },
-        "bag": {
-          "bouwjaar": 2010,
-          "oppervlakte": 74,
-          "gebruiksdoel": "logiesfunctie",
-          "pandstatus": "Pand in gebruik",
-          "status": "Verblijfsobject in gebruik",
-          "wijk": "Wijk 98 Verspreide bebouwing",
-          "buurt": "Dordtse Biesbosch"
-        },
-        "cbs": {
-          "wijkcode": "GM0505",
-          "gemeente": "Dordrecht",
-          "bevolkingsdichtheid": 1583,
-          "gem_woz_x1000": 331,
-          "pct_koop": 58,
-          "pct_huur": 42,
-          "pct_corp": 28,
-          "pct_meergezins": 45,
-          "nieuwbouw_woningen": 525
-        },
-        "wijk_kwaliteit": 60,
-        "monument": {
-          "is_rijksmonument": false
-        },
-        "risks": {
-          "flags": [
-            {
-              "niveau": "oranje",
-              "label": "BAG: logiesfunctie",
-              "details": "Officieel geen woonbestemming in BAG — transformatie-vergunning nodig."
-            }
-          ],
-          "kansen": [],
-          "zwaarste": "oranje",
-          "aantal": 1
-        },
-        "dealscore": {
-          "score": 3,
-          "grade": "D",
-          "breakdown": [
-            {
-              "onderdeel": "Marge",
-              "punten": 8,
-              "uitleg": "8.2% (worst-case P25) → 8/30"
-            },
-            {
-              "onderdeel": "Verkoop-confidence",
-              "punten": 0,
-              "uitleg": "onvoldoende (0/100) — N=0 refs"
-            },
-            {
-              "onderdeel": "Verkoop onbetrouwbaar",
-              "punten": -10,
-              "uitleg": "Geen/te weinig vergelijkbare panden"
-            },
-            {
-              "onderdeel": "Kwaliteitsscore",
-              "punten": 5,
-              "uitleg": "5/10 (bouwjaar/label/eigen grond/etc)"
-            }
-          ]
-        },
-        "bod_advies": {
-          "vraagprijs": 149500,
-          "aggressief": {
-            "bod": 131560,
-            "korting_pct": 12.0,
-            "label": "Agressief"
-          },
-          "markt": {
-            "bod": 142025,
-            "korting_pct": 5.0,
-            "label": "Markt"
-          },
-          "plafond": {
-            "bod": 145014,
-            "tekst": "145,014",
-            "label": "Plafond (10% worst-marge)"
-          },
-          "korting_modifier": 0.0,
-          "argumenten": [],
-          "strategie": "Krappe deal — pas bij aggressief bod rendabel."
-        }
-      }
-    },
-    {
       "adres": "Polderlaan 46 B",
       "stad": "Rotterdam",
       "postcode": "3074 ME",
@@ -1929,11 +1469,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-23T14:50:00.658833",
-        "laatste_gezien": "2026-12-23T14:50:00.658833",
+        "eerste_gezien": "2026-12-24T14:50:19.718569",
+        "laatste_gezien": "2026-12-24T14:50:19.718569",
         "prijs_historie": [
           {
-            "ts": "2026-12-23T14:50:00.658833",
+            "ts": "2026-12-24T14:50:19.718569",
             "prijs": 325000
           }
         ],
@@ -2299,11 +1839,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-23T14:50:00.658833",
-          "laatste_gezien": "2026-12-23T14:50:00.658833",
+          "eerste_gezien": "2026-12-24T14:50:19.718569",
+          "laatste_gezien": "2026-12-24T14:50:19.718569",
           "prijs_historie": [
             {
-              "ts": "2026-12-23T14:50:00.658833",
+              "ts": "2026-12-24T14:50:19.718569",
               "prijs": 325000
             }
           ],
@@ -2441,11 +1981,11 @@
       "is_opknapper": false,
       "motion": {
         "dagen_online": 0,
-        "eerste_gezien": "2026-12-23T14:50:00.694248",
-        "laatste_gezien": "2026-12-23T14:50:00.694248",
+        "eerste_gezien": "2026-12-24T14:50:19.738512",
+        "laatste_gezien": "2026-12-24T14:50:19.738512",
         "prijs_historie": [
           {
-            "ts": "2026-12-23T14:50:00.694248",
+            "ts": "2026-12-24T14:50:19.738512",
             "prijs": 325000
           }
         ],
@@ -2811,11 +2351,11 @@
         },
         "motion": {
           "dagen_online": 0,
-          "eerste_gezien": "2026-12-23T14:50:00.694248",
-          "laatste_gezien": "2026-12-23T14:50:00.694248",
+          "eerste_gezien": "2026-12-24T14:50:19.738512",
+          "laatste_gezien": "2026-12-24T14:50:19.738512",
           "prijs_historie": [
             {
-              "ts": "2026-12-23T14:50:00.694248",
+              "ts": "2026-12-24T14:50:19.738512",
               "prijs": 325000
             }
           ],
